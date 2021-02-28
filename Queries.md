@@ -28,24 +28,3 @@ To make it easier to find the correct type of query, refer to this table:
 | QueryAllBy*  | Returns an empty List | Returns a List with the Views | Returns a List with the Views |
 
 The single queries return a Xamarin.Forms [View](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.view?view=xamarin-forms) object, and the multiple queries return is a .NET [List](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0), so you can do anything you want with the result, like checking for a specific property (e.g.: `IsVisible`) or do more filtering (e.g.: `First`, `Last`, `Skip`, etc.).
-
-### Emulating interactions
-
-Right now the only implemented interaction is the `Tap` gesture. If your View has a `TapGestureRecognizer`, you can trigger a `Tap` using the `Renderer`:
-
-```csharp
-[Test]
-public void TapShouldSetTheLabelTextToTrueWhenTappedTwice()
-{
-    var renderer = new Renderer<App>();
-    var screen = renderer.Render<MainPage>();
-    // Just to show that there is a Label representing if the user Tapped.
-    Assert.NotNull(screen.GetByText<Label>("False"));
-
-    // Tries to tap on the Button with text "Tappable Button" twice.
-    renderer.Tap(screen.GetByText("Tappable Button"), 2);
-
-    // The "Tappable Button" triggers a command that updates the other Label property
-    Assert.NotNull(screen.GetByText<Label>("True"));
-}
-```
