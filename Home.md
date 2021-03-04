@@ -4,3 +4,4 @@ If you want to get started, I recommend reading about the library in the [README
 
 Understanding how the library works:
 - [Queries](https://github.com/akamud/Xamarin.Forms.TestingLibrary/wiki/Queries)
+- [Interactions](https://github.com/akamud/Xamarin.Forms.TestingLibrary/wiki/Interactions)
