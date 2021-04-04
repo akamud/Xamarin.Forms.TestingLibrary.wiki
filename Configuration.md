@@ -42,3 +42,5 @@ Xamarin.Forms.TestingLibrary formats some properties to make it more readable, i
 The formatter looks for the **first** formatter able to format the given property, so the **order matters**. That's why the `DefaultValueFormatter` is registered last, it simply calls `ToString` when no other formatter was able to respond.
 
 If you want to provide extra formatters, you can just add new formatters to the start of the list. If for some reason you need to add formatter in a specific order, you can also replace the provided formatters altogether, so you can build your own list. This can be achieved by setting the `TestingLibraryOptions.DebugOptions.DefaultValueFormatter` property.
+
+The formatter architecture was based on [FluentAssertions' Formatters](https://github.com/fluentassertions/fluentassertions).
