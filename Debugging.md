@@ -5,7 +5,7 @@ Since nothing *actually* gets drawn because we are not running on any specific p
 The `Screen` object has a useful method for that called `Debug`. Anytime you call the `Debug` method, a tree will be rendered to the desired output (`Console.Out` by default) showing all the page hierarchy with its relevant properties. The Debug also returns the same string that was rendered, so you can inspect it or store it in a variable.  
 You can call `Debug` any time so you can see the page before or after you interact with it.
 
-Here`s an example:
+Here's an example:
 
 We have this simple page:
 ```xaml
